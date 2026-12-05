@@ -1,0 +1,7 @@
+build/
+build_*/
+*.dmg
+.DS_Store
+*.user
+.agents/
+.gemini/
